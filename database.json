@@ -1,0 +1,275 @@
+{
+    "users": [
+        {
+            "login": "срловло",
+            "password": "2231",
+            "role": "client"
+        },
+        {
+            "login": "",
+            "password": "",
+            "role": "client"
+        },
+        {
+            "id": 3,
+            "login": "123",
+            "password": "123",
+            "role": "customer",
+            "fio": "Верниченко Иван",
+            "phone": "79493087257",
+            "email": ""
+        },
+        {
+            "id": 4,
+            "login": "899889",
+            "password": "000",
+            "role": "customer"
+        }
+    ],
+    "products": [
+        {
+            "sku": "56780000",
+            "name": "Джинсы",
+            "category": "Одежда",
+            "price": 5709.0,
+            "quantity": 120,
+            "desc": "Синие джинсы турецкое качество",
+            "images": [
+                "C:\\Users\\User\\source\\repos\\main\\main\\images\\6070824465.jpg",
+                "C:\\Users\\User\\source\\repos\\main\\main\\images\\MP002XW0E92B_21155275_4_v1_2x.jpeg"
+            ]
+        },
+        {
+            "sku": "234567",
+            "name": "Венчик",
+            "category": "Кухня",
+            "price": 333.0,
+            "quantity": 86,
+            "desc": "Венчик для взбалтывания",
+            "images": [
+                "C:\\Users\\User\\source\\repos\\main\\main\\images\\2026-04-15_20-12-12.png"
+            ]
+        },
+        {
+            "sku": "68667578",
+            "name": "Кроссовки",
+            "category": "Спорт",
+            "price": 4578.0,
+            "quantity": 999,
+            "desc": "Мужские синие кроссовки",
+            "images": [
+                "C:\\Users\\User\\source\\repos\\main\\main\\images\\кроссовки.jpeg"
+            ]
+        },
+        {
+            "sku": "35465",
+            "name": "Ноутбук HP",
+            "category": "Электроника",
+            "price": 100000.0,
+            "quantity": 187,
+            "desc": "Отличный ноутбук",
+            "images": [
+                "C:\\Users\\User\\source\\repos\\main\\main\\images\\100000565832b1.jpg"
+            ]
+        },
+        {
+            "sku": "435465768",
+            "name": "Xiome",
+            "category": "Электроника",
+            "price": 90000.0,
+            "quantity": 676,
+            "desc": "Смартфон черного цвета",
+            "images": [
+                "C:\\Users\\User\\source\\repos\\main\\main\\images\\orig.jpg"
+            ]
+        },
+        {
+            "sku": "46768",
+            "name": "Джинсы",
+            "category": "Одежда",
+            "price": 5778.0,
+            "quantity": 233,
+            "desc": "Синие джинсы",
+            "images": [
+                "C:\\Users\\User\\source\\repos\\main\\main\\images\\MP002XW0E92B_21155275_4_v1_2x.jpeg"
+            ]
+        },
+        {
+            "sku": "35465768",
+            "name": "Ноутбук Huawei",
+            "category": "Электроника",
+            "price": 93789.0,
+            "quantity": 578,
+            "desc": "Рабочий ноутбук",
+            "images": [
+                "C:\\Users\\User\\source\\repos\\main\\main\\images\\orig (1).jpg"
+            ]
+        },
+        {
+            "sku": "6576879",
+            "name": "Плюшевый мишка",
+            "category": "Дети",
+            "price": 345.0,
+            "quantity": 565,
+            "desc": "Лучший подарок для вашего ребенка",
+            "images": [
+                "C:\\Users\\User\\source\\repos\\main\\main\\images\\ef1c1dcdba078ebd481f0d5543791dae2071f2a0_original.jpeg"
+            ]
+        }
+    ],
+    "settings": {
+        "cats": [
+            "Общее",
+            "Спорт"
+        ],
+        "units": [
+            "шт",
+            ""
+        ]
+    },
+    "orders": [
+        {
+            "id": 102,
+            "customer": "123",
+            "fio": "Верниченко Иван",
+            "phone": "+79493087257",
+            "product": "кроссовки",
+            "sku": "12345678",
+            "date": "2026-04-15 18:56",
+            "status": "Прибыло в пункт",
+            "price": 3500.0
+        },
+        {
+            "id": 104,
+            "customer": "123",
+            "fio": "Верниченко Иван",
+            "phone": "+79493087257",
+            "product": "Венчик",
+            "sku": "9999999",
+            "date": "2026-04-15 19:41",
+            "status": "Прибыло в пункт",
+            "price": 300.0
+        },
+        {
+            "id": 102,
+            "customer": "123",
+            "fio": "Верниченко Иван",
+            "phone": "+79493087257",
+            "product": "Джинсы",
+            "sku": "5467879",
+            "date": "2026-04-15 20:00",
+            "status": "Прибыло в пункт",
+            "price": 2598.0
+        },
+        {
+            "id": 104,
+            "customer": "123",
+            "fio": "Верниченко Иван",
+            "phone": "+79493087257",
+            "product": "Джинсы",
+            "sku": "56780000",
+            "date": "2026-04-15 20:34",
+            "status": "Прибыло в пункт",
+            "price": 5709.0
+        },
+        {
+            "id": 105,
+            "customer": "123",
+            "fio": "Верниченко Иван",
+            "phone": "+79493087257",
+            "product": "Джинсы",
+            "sku": "56780000",
+            "date": "2026-04-15 20:35",
+            "status": "Оформлен",
+            "price": 5709.0
+        },
+        {
+            "id": 106,
+            "customer": "123",
+            "fio": "Верниченко Иван",
+            "phone": "+79493087257",
+            "product": "Венчик",
+            "sku": "234567",
+            "date": "2026-04-15 20:52",
+            "status": "В пути",
+            "price": 333.0
+        },
+        {
+            "id": 106,
+            "customer": "123",
+            "fio": "Верниченко Иван",
+            "phone": "+79493087257",
+            "product": "Ноутбук HP",
+            "sku": "35465",
+            "date": "2026-04-15 21:33",
+            "status": "В пути",
+            "price": 100000.0
+        },
+        {
+            "id": 107,
+            "customer": "123",
+            "fio": "Верниченко Иван",
+            "phone": "79493087257",
+            "product": "Xiome",
+            "sku": "435465768",
+            "date": "2026-04-17 20:25",
+            "status": "Оформлен",
+            "price": 90000.0
+        },
+        {
+            "id": 108,
+            "customer": "123",
+            "fio": "Верниченко Иван",
+            "phone": "79493087257",
+            "product": "Джинсы",
+            "sku": "56780000",
+            "date": "2026-04-17 20:29",
+            "status": "Оформлен",
+            "price": 5709.0
+        },
+        {
+            "id": 109,
+            "customer": "123",
+            "fio": "Верниченко Иван",
+            "phone": "79493087257",
+            "product": "Плюшевый мишка",
+            "sku": "6576879",
+            "date": "2026-04-17 20:29",
+            "status": "Оформлен",
+            "price": 345.0
+        },
+        {
+            "id": 110,
+            "customer": "123",
+            "fio": "Верниченко Иван",
+            "phone": "79493087257",
+            "product": "Плюшевый мишка",
+            "sku": "6576879",
+            "date": "2026-04-17 20:35",
+            "status": "Оформлен",
+            "price": 345.0
+        },
+        {
+            "id": 111,
+            "customer": "123",
+            "fio": "Верниченко Иван",
+            "phone": "79493087257",
+            "product": "Джинсы",
+            "sku": "46768",
+            "date": "2026-04-17 20:35",
+            "status": "Оформлен",
+            "price": 5778.0
+        },
+        {
+            "id": 112,
+            "customer": "123",
+            "fio": "Верниченко Иван",
+            "phone": "79493087257",
+            "product": "Ноутбук HP",
+            "sku": "35465",
+            "date": "2026-04-17 20:37",
+            "status": "Оформлен",
+            "price": 100000.0
+        }
+    ]
+}

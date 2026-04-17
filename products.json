@@ -1,0 +1,16 @@
+[
+    {
+        "sku": "A100",
+        "name": "Кроссовки",
+        "barcode": "111",
+        "quantity": 10,
+        "price": 5000
+    },
+    {
+        "sku": "B200",
+        "name": "Куртка",
+        "barcode": "222",
+        "quantity": 3,
+        "price": 8000
+    }
+]
